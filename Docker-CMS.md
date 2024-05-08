@@ -33,7 +33,7 @@ Maak een MySQL-container voor de database met het volgende commando:
 docker run -d --name mysql-container --network wordpress-net -e MYSQL_ROOT_PASSWORD=jouw_wachtwoord -e MYSQL_DATABASE=wordpress -e MYSQL_USER=wordpress -e MYSQL_PASSWORD=jouw_wachtwoord mysql:5.7
 ```
 
-Vervang `jou°wachtwoord` door een zelf gekozen wachtwoord.
+Vervang `jou_wachtwoord` door een zelf gekozen wachtwoord.
 
 ## Stap 4: WordPress configureren
 
