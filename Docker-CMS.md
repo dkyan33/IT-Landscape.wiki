@@ -2,6 +2,26 @@
 
 Hier zal ik stap voor stap uitleggen hoe een lokale WordPress-website opzetten met behulp van Docker.
 
+## Welke CMS hebben we gekozen?
+
+### WordPress
+
+**Voordelen:**
+- **Gebruiksvriendelijkheid:** WordPress biedt een intuïtieve interface die gemakkelijk te leren en te gebruiken is.
+- **Flexibiliteit:** WordPress is zeer aanpasbaar met duizenden plugins en thema's.
+- **Community Support:** Er is een grote community die ondersteuning en uitgebreide documentatie biedt.
+- **Schaalbaarheid:** Geschikt voor zowel kleine als grote websites.
+
+**Nadelen:**
+- **Prestaties:** Kan traag worden als er veel plugins en thema's worden geïnstalleerd.
+- **Complexiteit:** Voor geavanceerde aanpassingen kan enige technische kennis vereist zijn.
+- **Beveiliging:** Omdat het populair is, is het een vaak doelwit voor aanvallen en vereist het regelmatige updates en beveiligingsmaatregelen.
+
+**Waarom hebben we voor WordPress gekozen?**
+We hebben gekozen voor WordPress vanwege de balans tussen gebruiksgemak en flexibiliteit, evenals de brede ondersteuning en documentatie die beschikbaar is. Dit maakt het een uitstekende keuze voor zowel beginners als ervaren gebruikers.
+
+![comparison matrix](https://www.prometsource.com/system/files/2023-09/drupal_wordpress_comparison.jpg)
+
 ## Vereisten
 
 - Docker Desktop
