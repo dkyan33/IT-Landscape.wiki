@@ -78,8 +78,9 @@ verwijderd een docker image.
 
 ## Dockerfile
 
+![voorbeeld foto](https://ibb.co/ns93zNx)
 
-###uitleg dockerfile 
+### uitleg dockerfile 
 
 - FROM: Specificeert de basisimage.
 - LABEL: Maakt metagegevens aan de image toe.
