@@ -78,7 +78,7 @@ verwijderd een docker image.
 
 ## Dockerfile
 
-![voorbeeld foto](/dockerFile.png)
+![voorbeeld foto](https://github.com/dkyan33/IT-Landscape/blob/main/dockerFile.png)
 
 ### uitleg dockerfile 
 
