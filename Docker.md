@@ -50,7 +50,7 @@ Docker kan op verschillende besturingssystemen worden geïnstalleerd. Hieronder 
 
 ## Basiscommando's
 
-Hieronder volgt een overzicht van essentiële Docker-commando's, inclusief uitleg en voorbeelden.
+Hieronder volgt een overzicht van essentiële Docker-commando's, inclusief uitleg.
 
 ### `docker run`
 
