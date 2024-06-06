@@ -78,3 +78,5 @@ Verder heb ik nog de elementor plugin geïnstalleerd voor de cv pagina, dit maak
 Dit is mijn uiteindelijke cv pagina geworden.
 ![installatie foto](https://github.com/dkyan33/IT-Landscape/blob/main/cv-foto.png)
 
+## andere opties
+Persoonlijk ind ik het fijner om te werken met een headless CMS, deze zorgt enkel voor de backend waardoor je voor de frontend een framework naar keuze kunt gebruiken. Deze werkt doormiddel van API calls te sturen en ontvangen om zo content zoals tekst en foto's etc door te geven naar je website om deze content te kunnen tonen.
