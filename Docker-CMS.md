@@ -68,9 +68,9 @@ Ga naar http://localhost:8080 in je webbrowser en volg de instructies om WordPre
 
 Volg de instructies op het scherm om de installatie van WordPress te voltooien.
 
-![installatie foto](https://ibb.co/HgpCmzj)
-![installatie foto](https://ibb.co/TbFbRc9)
-![installatie foto](https://ibb.co/SJ0sk3b)
-![installatie foto](https://ibb.co/Z8h3VZF)
+![installatie foto](https://github.com/dkyan33/IT-Landscape/blob/main/wp-main-setup.png)
+![installatie foto](https://github.com/dkyan33/IT-Landscape/blob/main/wp-language-select.png)
+![installatie foto](https://github.com/dkyan33/IT-Landscape/blob/main/wp-login.png)
+![installatie foto](https://github.com/dkyan33/IT-Landscape/blob/main/wp-dashboard.png)
 
 
