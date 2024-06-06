@@ -105,3 +105,9 @@ Het maken van backups is cruciaal voor het veiligstellen van je gegevens.
 ## Conclusie
 
 MongoDB is een krachtige en flexibele database die eenvoudig te installeren en te beheren is, vooral met behulp van Docker. Door de juiste configuratie en regelmatige backups kun je ervoor zorgen dat je gegevens veilig en toegankelijk blijven.
+
+## MongoDb Compass foto's
+![stap foto](https://github.com/dkyan33/IT-Landscape/blob/main/mdb-compass1.png)
+![stap foto](https://github.com/dkyan33/IT-Landscape/blob/main/mdb-compass2.png)
+![stap foto](https://github.com/dkyan33/IT-Landscape/blob/main/mdb-compass3.png)
+![stap foto](https://github.com/dkyan33/IT-Landscape/blob/main/mongodb-compass4.png)
