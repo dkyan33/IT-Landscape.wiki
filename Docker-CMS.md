@@ -73,4 +73,8 @@ Volg de instructies op het scherm om de installatie van WordPress te voltooien.
 ![installatie foto](https://github.com/dkyan33/IT-Landscape/blob/main/wp-login.png)
 ![installatie foto](https://github.com/dkyan33/IT-Landscape/blob/main/wp-dashboard.png)
 
+## CV
+Verder heb ik nog de elementor plugin geïnstalleerd voor de cv pagina, dit maakt complexere pagina's bouwen in wordpress net iets makkelijker. Het heeft een gratis versie maar voor alle functies betaal je wel een subscription fee.
+Dit is mijn uiteindelijke cv pagina geworden.
+![installatie foto](https://github.com/dkyan33/IT-Landscape/blob/main/cv-foto.png)
 
